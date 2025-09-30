@@ -1,0 +1,12 @@
+.idea
+config.py
+venv
+.DS_Store
+__pycache__
+*.json
+yelp_academic_dataset_business.json
+yelp_academic_dataset_review.json
+yelp_academic_dataset_user.json
+yelp_academic_dataset_checkin.json
+yelp_academic_dataset_tip.json
+yelp_academic_dataset_photo.json
